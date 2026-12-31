@@ -1,0 +1,13 @@
+config_version=5
+
+[application]
+
+config/name="Granular Physics"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/granular_physics/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
